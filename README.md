@@ -1,0 +1,1 @@
+# Automated-Supercritical-Geothermal-Hot-Dry-Rock-Turbine-Grid
